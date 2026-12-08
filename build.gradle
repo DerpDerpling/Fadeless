@@ -23,15 +23,17 @@ repositories {
 		url = "https://maven.terraformersmc.com/"
 	}
 	maven {
-		url = "https://maven.midnightdust.eu/releases"
+		name 'Xander Maven'
+		url 'https://maven.isxander.dev/releases'
 	}
+
 }
 
 dependencies {
 	// To change the versions see the gradle.properties file
 	minecraft "com.mojang:minecraft:${project.minecraft_version}"
 	implementation "net.fabricmc:fabric-loader:${project.loader_version}"
-	implementation include ("eu.midnightdust:midnightlib:${project.midnightlib_version}")
+	implementation "dev.isxander:yet-another-config-lib:${project.yacl_version}"
 	// Fabric API. This is technically optional, but you probably want it anyway.
 	implementation "net.fabricmc.fabric-api:fabric-api:${project.fabric_version}"
 
@@ -41,14 +43,14 @@ dependencies {
 
 processResources {
 	inputs.property "version", project.version
+	inputs.property "minecraft_version", project.minecraft_version
 
 	filesMatching("fabric.mod.json") {
-		expand "version": inputs.properties.version
+		expand(
+				"version": project.version,
+				"minecraft_version": project.minecraft_version
+		)
 	}
-}
-
-tasks.withType(JavaCompile).configureEach {
-	it.options.release = 25
 }
 
 java {

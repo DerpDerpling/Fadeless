@@ -2,12 +2,14 @@ package derp.fadeless.config;
 
 import com.terraformersmc.modmenu.api.ConfigScreenFactory;
 import com.terraformersmc.modmenu.api.ModMenuApi;
-import eu.midnightdust.lib.config.MidnightConfig;
+import net.fabricmc.loader.api.FabricLoader;
 
-public class ModMenuInit implements ModMenuApi {
+public final class ModMenuInit implements ModMenuApi {
     @Override
     public ConfigScreenFactory<?> getModConfigScreenFactory() {
-        return parent -> MidnightConfig.getScreen(parent, "fadeless");
+        if (!FabricLoader.getInstance().isModLoaded("yet_another_config_lib_v3")) {
+            return ModMenuApi.super.getModConfigScreenFactory();
+        }
+        return FadelessConfigScreen::create;
     }
-
 }

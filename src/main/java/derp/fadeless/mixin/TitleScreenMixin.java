@@ -7,7 +7,7 @@ import org.spongepowered.asm.mixin.Unique;
 import org.spongepowered.asm.mixin.injection.Constant;
 import org.spongepowered.asm.mixin.injection.ModifyConstant;
 
-import static derp.fadeless.config.FadelessConfig.titlescreenfadetime;
+import static derp.fadeless.config.FadelessConfig.titlescreenFadetime;
 
 
 @Mixin(TitleScreen.class)
@@ -17,12 +17,10 @@ public class TitleScreenMixin {
             method = "extractRenderState", constant = @Constant(floatValue = 2000.0F, ordinal = 0), require = 0
     )
     public float removeFade(float instance) {
-        if (FadelessConfig.titlescreenFade.equals(FadelessConfig.TitleScreenFadeEnabled.DISABLED)) return animationSpeed() * 2;
-        return instance;
-    }
+        if (FadelessConfig.titlescreenFade == FadelessConfig.TitleScreenFadeEnabled.DISABLED) {
+            return 0.001F;
+        }
 
-    @Unique
-    private float animationSpeed() {
-        return titlescreenfadetime;
+        return titlescreenFadetime * 1000.0F;
     }
 }

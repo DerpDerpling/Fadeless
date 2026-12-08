@@ -1,28 +1,24 @@
 {
-    "fadeless.midnightconfig.title": "Fadeless Config",
-    "fadeless.midnightconfig.subtitleFade.tooltip": "Toggles the subtle fade on the Subtitle text. \n\n§lDefault §a§lEnabled",
-    "fadeless.midnightconfig.subtitleFade": "Subtitle Fade",
-    "fadeless.midnightconfig.enum.SubtitleFade.DISABLED": "§cDisabled",
-    "fadeless.midnightconfig.enum.SubtitleFade.ENABLED": "§aEnabled",
+  "fadeless.config.category.general": "Fadeless Config",
+  "fadeless.config.group.screens": "Screens & Loading",
+  "fadeless.config.group.hud": "HUD",
 
-    "fadeless.midnightconfig.chatFade": "Chat Fade",
-    "fadeless.midnightconfig.chatFade.tooltip": "Toggles the fade out of the chat box. \n\n§lDefault §a§lEnabled",
-    "fadeless.midnightconfig.enum.ChatFade.DISABLED": "§cDisabled",
-    "fadeless.midnightconfig.enum.ChatFade.ENABLED": "§aEnabled",
-    "fadeless.midnightconfig.enum.ChatFade.PERMANENT": "§cPermanent",
+  "fadeless.config.overlay_fade": "Loading Overlay Fade",
+  "fadeless.config.overlay_fade.desc": "Toggle the Mojang loading overlay fade.",
 
-    "fadeless.midnightconfig.customChatFadeTime.tooltip": "This controls how long it takes for the chat to fade out. \n20 Ticks = 1 second \n\n§lDefault 200",
-    "fadeless.midnightconfig.customChatFadeTime": "Chat Fade Duration",
+  "fadeless.config.title_screen_fade": "Title Screen Fade",
+  "fadeless.config.title_screen_fade.desc": "Toggle the title screen fade entirely.",
+  "fadeless.config.title_screen_fade_time": "Title Screen Fade Duration",
+  "fadeless.config.title_screen_fade_time.desc": "Controls how long the title screen takes to fade in. \n\nThis only applies when Title Screen Fade is enabled.",
 
-    "fadeless.midnightconfig.titlescreenFade": "Title Screen Fade",
-    "fadeless.midnightconfig.titlescreenFade.tooltip": "Toggle Title Screen Fade entirely. \n\n§lDefault §c§lDisabled",
-    "fadeless.midnightconfig.titlescreenfadetime": "Title Screen Fade Duration",
-    "fadeless.midnightconfig.titlescreenfadetime.tooltip": "This controls how long it takes for the title screen to fade in. \n\n§lDefault 0.0 §r§o(this option only works if Title Screen Fade is §a§oEnabled§r§o)",
-    "fadeless.midnightconfig.enum.TitleScreenFadeEnabled.DISABLED": "§cDisabled",
-    "fadeless.midnightconfig.enum.TitleScreenFadeEnabled.ENABLED": "§aEnabled",
+  "fadeless.config.subtitle_fade": "Subtitle Fade",
+  "fadeless.config.subtitle_fade.desc": "Toggle the subtle fade on subtitle text.",
 
-    "fadeless.midnightconfig.overlayFade": "Loading Overlay Fade",
-    "fadeless.midnightconfig.overlayFade.tooltip": "Toggle the Mojang loading overlay fade. \n\n§lDefault §c§lDisabled",
-    "fadeless.midnightconfig.enum.OverlayFade.DISABLED": "§cDisabled",
-    "fadeless.midnightconfig.enum.OverlayFade.ENABLED": "§aEnabled"
+  "fadeless.config.chat_fade": "Chat Fade",
+  "fadeless.config.chat_fade.desc": "Controls chat fading. \n\nDisabled keeps messages fully visible until the duration expires \n\nPermanent keeps them visible indefinitely.",
+  "fadeless.config.chat_fade_time": "Chat Fade Duration",
+  "fadeless.config.chat_fade_time.desc": "Controls how long chat messages remain visible or take to fade out",
+  "fadeless.config.option.enabled": "§aEnabled",
+  "fadeless.config.option.disabled": "§cDisabled",
+  "fadeless.config.option.permanent": "§cPermanent"
 }

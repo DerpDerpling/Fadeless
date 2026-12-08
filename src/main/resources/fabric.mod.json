@@ -11,14 +11,19 @@
     "sources": "https://github.com/DerpDerpling/Fadeless",
     "issues": "https://github.com/DerpDerpling/Fadeless/issues"
   },
-  "authors": ["DerpDerpling, UltimateBoomer (Original Author)"],
+  "authors": [
+    "DerpDerpling, UltimateBoomer (Original Author)"
+  ],
   "entrypoints": {
     "main": [
       "derp.fadeless.Fadeless::onInitialize"
+    ],
+    "modmenu": [
+      "derp.fadeless.config.ModMenuInit"
     ]
   },
   "depends": {
-    "minecraft": ">=26.3",
+    "minecraft": "${minecraft_version}",
     "fabric-api": "*"
   },
   "accessWidener": "fadeless.accesswidener",
@@ -26,5 +31,9 @@
   "mixins": [
     "fadeless.mixins.json"
   ],
-  "custom": {}
+  "custom": {},
+  "suggests": {
+    "modmenu": "*",
+    "yet_another_config_lib_v3": "*"
+  }
 }

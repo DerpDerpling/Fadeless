@@ -38,7 +38,7 @@ public abstract class ChatComponentMixin {
                 double d = (double) ticksElapsed / (double) maxTicks;
                 d = 1.0D - d;
                 d *= 10.0D;
-                d = Mth.clamp(d, 0.0D, 1.0D);
+                d = Math.clamp(d, 0.0D, 1.0D);
                 d *= d;
                 yield (float) d;
             }
