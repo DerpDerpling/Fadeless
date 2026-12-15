@@ -37,8 +37,9 @@ public final class FadelessConfigScreen {
                 .controller(option -> FloatSliderControllerBuilder.create(option)
                         .range(0.0F, 200.0F)
                         .step(1.0F)
-                        .formatValue(value -> Component.literal(
-                                String.format("%.0f seconds", value)
+                        .formatValue(value -> Component.translatable(
+                                "fadeless.unit.seconds",
+                                String.format("%.0f", value)
                         )))
                 .binding(0.0F, () -> FadelessConfig.titlescreenFadetime, value -> FadelessConfig.titlescreenFadetime = value)
                 .available(FadelessConfig.titlescreenFade == FadelessConfig.TitleScreenFadeEnabled.ENABLED)
@@ -70,7 +71,9 @@ public final class FadelessConfigScreen {
                 .controller(option -> IntegerSliderControllerBuilder.create(option)
                         .range(0, 10000)
                         .step(20)
-                        .formatValue(value -> Component.literal(String.format("%.0f seconds", value / 20.0F)
+                        .formatValue(value -> Component.translatable(
+                                "fadeless.unit.seconds",
+                                String.format("%.0f", value / 20.0F)
                         )))
                 .binding(200, () -> FadelessConfig.customChatFadeTime, value -> FadelessConfig.customChatFadeTime = value)
                 .available(FadelessConfig.chatFade != FadelessConfig.ChatFade.PERMANENT)

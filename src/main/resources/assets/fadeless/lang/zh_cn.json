@@ -1,0 +1,32 @@
+{
+  "modmenu.descriptionTranslation.fadeless": "移除淡出动画！",
+  "fadeless.config.title": "Fadeless 设置",
+  "fadeless.config.category.general": "Fadeless 配置",
+  "fadeless.config.group.screens": "屏幕与加载",
+  "fadeless.config.group.hud": "HUD 显示",
+
+  "fadeless.config.overlay_fade": "加载遮罩淡出",
+  "fadeless.config.overlay_fade.desc": "切换 Mojang 加载遮罩的淡出效果。",
+
+  "fadeless.config.title_screen_fade": "标题界面淡入",
+  "fadeless.config.title_screen_fade.desc": "切换是否启用标题界面的淡入效果。",
+  "fadeless.config.title_screen_fade_time": "标题界面淡入时长",
+  "fadeless.config.title_screen_fade_time.desc": "控制标题界面淡入所需的时间。\n\n仅在启用标题界面淡入时生效。",
+
+  "fadeless.config.subtitle_fade": "字幕淡出",
+  "fadeless.config.subtitle_fade.desc": "切换字幕文本的细微淡出效果。",
+
+  "fadeless.config.chat_fade": "聊天消息淡出",
+  "fadeless.config.chat_fade.desc": "控制聊天消息的淡出效果。\n\n禁用：消息在持续时间结束前保持完全可见。\n\n永久：消息将无限期保持可见。",
+  "fadeless.config.chat_fade_time": "聊天消息淡出时长",
+  "fadeless.config.chat_fade_time.desc": "控制聊天消息保持可见或淡出所需的时间。",
+  "fadeless.config.option.enabled": "§a已启用",
+  "fadeless.config.option.disabled": "§c已禁用",
+  "fadeless.config.option.permanent": "§c永久",
+
+  "fadeless.unit.seconds": "%s 秒",
+  "fadeless.unit.ticks": "%s 刻",
+
+  "fadeless.command.config.unavailable": "请使用 /fadeless config <option> [value]。在 /fadeless config 后按 Tab 可查看选项，或下载 %s 以获得可视化配置编辑器。",
+  "fadeless.command.save_failed": "已在当前会话中修改 %s，但无法保存 fadeless.json。"
+}

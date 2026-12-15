@@ -1,4 +1,6 @@
 {
+  "modmenu.descriptionTranslation.fadeless": "Removes fade out animations!",
+  "fadeless.config.title": "Fadeless Settings",
   "fadeless.config.category.general": "Fadeless Config",
   "fadeless.config.group.screens": "Screens & Loading",
   "fadeless.config.group.hud": "HUD",
@@ -20,5 +22,11 @@
   "fadeless.config.chat_fade_time.desc": "Controls how long chat messages remain visible or take to fade out",
   "fadeless.config.option.enabled": "§aEnabled",
   "fadeless.config.option.disabled": "§cDisabled",
-  "fadeless.config.option.permanent": "§cPermanent"
+  "fadeless.config.option.permanent": "§cPermanent",
+
+  "fadeless.unit.seconds": "%s seconds",
+  "fadeless.unit.ticks": "%s ticks",
+
+  "fadeless.command.config.unavailable": "Use /fadeless config <option> [value]. Press Tab after /fadeless config to see the options, or download %s to get a visual config editor.",
+  "fadeless.command.save_failed": "Changed %s for this session. Could not save fadeless.json."
 }
