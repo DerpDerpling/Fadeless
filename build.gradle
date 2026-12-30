@@ -23,8 +23,8 @@ repositories {
 		url = "https://maven.terraformersmc.com/"
 	}
 	maven {
-		name 'Xander Maven'
-		url 'https://maven.isxander.dev/releases'
+		name = 'Xander Maven'
+		url = 'https://maven.isxander.dev/releases'
 	}
 
 }
@@ -42,13 +42,16 @@ dependencies {
 }
 
 processResources {
-	inputs.property "version", project.version
-	inputs.property "minecraft_version", project.minecraft_version
+	def modVersion = project.version
+	def mcVersion = project.minecraft_version
+
+	inputs.property "version", modVersion
+	inputs.property "minecraft_version", mcVersion
 
 	filesMatching("fabric.mod.json") {
 		expand(
-				"version": project.version,
-				"minecraft_version": project.minecraft_version
+				"version": modVersion,
+				"minecraft_version": mcVersion
 		)
 	}
 }
